@@ -2,13 +2,13 @@ Welcome to the Mysql-from-Scracth wiki!
 
 query to show all the databases in mysql workbench
 
-show databases;
+**show databases;**
 
 query to select the specific database
 
-use testdb(name of the database);
+**use testdb**(name of the database);
 
 
 create a new table 
-create table users(username varchar(50),age int(3));
+**create table users(username varchar(50),age int(3));**
 
