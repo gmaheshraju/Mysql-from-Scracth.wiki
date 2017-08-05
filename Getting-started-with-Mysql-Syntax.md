@@ -15,3 +15,7 @@ create a new table
 query to show all the tables in specific database
 ### **use testdb(database name)**
 ### **show tables;**
+
+query to know the table structure
+### **describe users(table name);**
+### **desc users(table name);**
