@@ -1,4 +1,4 @@
-he MySQL DROP TABLE statement allows you to remove or delete a table from the MySQL database.
+MySQL DROP TABLE statement allows you to remove or delete a table from the MySQL database.
 
 query to drop table
 
