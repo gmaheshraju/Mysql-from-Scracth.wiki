@@ -27,7 +27,7 @@ Insert values into users table
 
 Insert multiple rows into users table
 
-**### insert into users(username,age) values("test1",10),("test2",20),("test3",30);**
+**### ### ### **insert into users(username,age) values("test1",10),("test2",20),("t**est3",30);**
 
 select query to get all the data from users table
 
